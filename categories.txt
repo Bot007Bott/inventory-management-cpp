@@ -1,0 +1,9 @@
+1|Electronics|Gadgets for daily use
+2|Clothing|Fashion essentials
+3|Groceries|Everyday food
+4|Books|Knowledge
+5|Furniture|Home & office
+6|Toys|For kids
+7|Automotive|car needs
+8|pet supplies|for dogs 
+9|drink|all kind 
